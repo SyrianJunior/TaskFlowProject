@@ -1,0 +1,32 @@
+[
+    {
+        "ID": "A0010",
+        "FirstName": "hadi",
+        "LastName": "sabouni",
+        "Gmail": "hadi123@gmail.com",
+        "PassWord": "Hadi12345",
+        "Role": "User",
+        "CreatedAt": "2026-12-16 10:53:00",
+        "UpdatedAt": ""
+    },
+    {
+        "ID": "A0011",
+        "FirstName": "eyad",
+        "LastName": "mando",
+        "Gmail": "eyadeyad@gmail.com",
+        "PassWord": "Eyad12345",
+        "Role": "Admin",
+        "CreatedAt": "2026-12-16 11:04:33",
+        "UpdatedAt": ""
+    },
+    {
+        "ID": "A0012",
+        "FirstName": "eyad",
+        "LastName": "mando",
+        "Gmail": "1",
+        "PassWord": "1",
+        "Role": "User",
+        "CreatedAt": "2026-12-16 23:10:36",
+        "UpdatedAt": ""
+    }
+]
